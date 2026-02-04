@@ -1,0 +1,19 @@
+# System files
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+ENV/
+
+# Testing and Coverage
+.hypothesis/
+.pytest_cache/
+
+# Build and Distribution
+dist/
+build/
+*.egg-info/
